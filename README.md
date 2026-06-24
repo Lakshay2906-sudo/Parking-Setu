@@ -119,13 +119,6 @@ parking-setu/
 
 ## 🚀 Installation
 
-### Clone Repository
-
-```bash
-git clone https://github.com/your-username/parking-setu.git
-cd parking-setu
-```
-
 ### Backend Setup
 
 ```bash
@@ -160,19 +153,3 @@ npm run dev
 * Increases utilization of unused parking spaces
 * Creates passive income opportunities
 * Supports smart city initiatives
-
----
-
-## 👨‍💻 Team Gigabyte
-
-Developed with the vision of creating India's largest peer-to-peer parking ecosystem.
-
-**Tagline:**
-*"Park Smart. Earn Smart. Connect with Parking Setu."*
-
-For the GitHub repository, add a hero image named `parking-setu-banner.png` at the top:
-
-```md
-![Parking Setu Banner](assets/parking-setu-banner.png)
-```
-
