@@ -1,0 +1,6 @@
+{
+  "name": "ParkingSetu",
+  "description": "India's premier marketplace platform for parking spaces. Drivers can search, book, and navigate to slots in real-time, while owners list spaces, set pricing, and track earnings.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
